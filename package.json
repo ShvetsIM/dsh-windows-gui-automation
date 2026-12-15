@@ -1,0 +1,27 @@
+{
+  "name": "dsh-windows-gui-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Desktop control for DeepSeek Harness: screenshots, validated clicks, typing, window and icon inspection, plus the desktop automation rules as a skill.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts",
+    "RULES.md",
+    "README.md",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

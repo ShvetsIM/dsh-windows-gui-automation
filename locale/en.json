@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-windows-gui-automation",
+    "description": "Screenshots, validated mouse and keyboard input, window and desktop-icon inspection, and the desktop automation rules returned on demand.",
+    "detail": "docs/DETAIL.md"
+  }
+}
